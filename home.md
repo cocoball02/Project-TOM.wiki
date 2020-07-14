@@ -1,1 +1,1 @@
-Welcome to the TOM-server wiki!
+Welcome to the TOM wiki!
