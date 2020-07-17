@@ -1,3 +1,5 @@
+API 문서 원본 : https://app.gitbook.com/@tom-api/s/tom-api-1/
+
 ![image](https://user-images.githubusercontent.com/49306239/87754458-ed6c1600-c83f-11ea-804a-726c918071e8.png)
 ![image](https://user-images.githubusercontent.com/49306239/87754485-f8bf4180-c83f-11ea-8c77-c232f172a290.png)
 ![image](https://user-images.githubusercontent.com/49306239/87754491-fceb5f00-c83f-11ea-92ed-e08108d6af3b.png)
