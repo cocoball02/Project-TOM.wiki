@@ -19,11 +19,11 @@
     - [[4주차 ()]]
   - 스프린트 회고
     - [[회고 템플릿]]
-    - [[SR 회고]]
-    - [[Bare Minimum 1 회고]]
-    - [[Bare Minimum 2 회고]]
-    - [[Advenced 회고]]
-    - [[Nightmare 회고]]
+    - [[SoftWare Requirement]]
+    - [[Bare Minimum 1]]
+    - [[Bare Minimum 2]]
+    - [[Advenced]]
+    - [[Nightmare]]
 - 룰
   - [[팀&커밋 룰]]
 - 참고 레퍼런스
