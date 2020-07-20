@@ -24,6 +24,6 @@
   - delete(폴더, 파일 삭제)
   - core(빌드 업무, 패키지 매미저 수정)
   - docs(문서 수정[readme.md나 gitignore])
-2. 각 Task 별 브랜치 명은 feature/10 으로 합니다.
+2. 각 Task 별 브랜치 명은 feature/issue Number 으로 합니다.
 
 
