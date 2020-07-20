@@ -1,7 +1,7 @@
 <details>
 <summary> Sprint 1 Review / 심다슬</summary>
 
-- date : 2020.00.00
+- date : 2020.07.17.
 - name : `본명` 심다슬
 - position : `server` 
 
@@ -17,7 +17,7 @@
 <details>
 <summary> Sprint 1 Review / 정근석</summary>
 
-- date : 2020.00.00
+- date : 2020.07.17.
 - name : `본명` 정근석
 - position : `client` 
 
@@ -34,7 +34,7 @@
 <details>
 <summary> Sprint 1 Review / 함석호</summary>
 
-- date : 2020.00.00
+- date : 2020.07.17.
 - name : `본명` 함석호
 - position : `Server` 
 
@@ -51,7 +51,7 @@
 <details>
 <summary> Sprint 1 Review / 황선주 </summary>
 
-- date : 2020.00.00
+- date : 2020.07.17.
 - name : `본명` 황선주
 - position : `client` 
 
