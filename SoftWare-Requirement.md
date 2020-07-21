@@ -1,4 +1,4 @@
-<details>
+ㄴ<details>
 <summary> SoftWare Requirement Review / 심다슬</summary>
 
 - date : 2020.07.17.
@@ -41,10 +41,10 @@
 ### 5F
 |5F Review|내용|
 |-------------------|---------------------|
-|Fact||
-|Feeling||
-|Finding||
-|Future Action||
+|Fact|전통시장의 상인들을 위한 오픈마켓에서 화훼 시장 오픈마켓으로 주제를 변경. 워크플로우, DB스키마, API문서 작성함.|
+|Feeling|새로운 아이디어를 만들어 SR을 작성하는것이 쉽지만은 않았다. 특히 DB의 구조를 짜는 부분이 약한부분인것을 알았다.|
+|Finding|프로젝트를 진행할 때 방향을 확실하게 정하고 시작해야한다는 것을 알았다. DB스키마를 짤때 고려해야하는 요소들이 무엇인지 조금이나마 알았다.|
+|Future Action|DB에 대한 자료를 더 찾아봐야겠다. NOSQL, RDBS를 모두 찾아볼 예정이다. 서버 구조를 작성하는 패턴을 더 공부해보겠다.|
 |Feedback||
 </details>
 
