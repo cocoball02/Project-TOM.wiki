@@ -1,4 +1,4 @@
-ㄴ<details>
+<details>
 <summary> SoftWare Requirement Review / 심다슬</summary>
 
 - date : 2020.07.17.
