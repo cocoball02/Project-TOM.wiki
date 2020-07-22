@@ -26,4 +26,11 @@
   - docs(문서 수정[readme.md나 gitignore])
 2. 각 Task 별 브랜치 명은 feature/issue Number 으로 합니다.
 
+## PR 룰
+1. 형식은 동사 / 이슈 번호 / 작업 내용
+- 동사 목록
+  - Feat(기능 추가)
+  - Fix(코드 수정)
+  - Update(코드,파일 추가)
+  
 
