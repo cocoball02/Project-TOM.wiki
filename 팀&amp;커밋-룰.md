@@ -28,11 +28,11 @@
 
 ## PR 룰
 1. 형식은 동사 / 이슈 번호 / 작업 내용
-<br> ex) Feat / 1 / server,DB 세팅 완료했습니다.
+<br> ex) Feature / 1 / server,DB 세팅 완료했습니다.
 <br> ex) Fix / 1 / DB migration 파일 수정했습니다.
 <br> ex) Update / 1 / DB migration 파일 컬럼 추가했습니다.
 - 동사 목록
-  - Feat(기능 추가)
+  - Feature(기능 추가)
   - Fix(코드 수정)
   - Update(코드,파일 추가)
   
