@@ -20,8 +20,7 @@
   - 스프린트 회고
     - [[회고 템플릿]]
     - [[SoftWare Requirement]]
-    - [[Bare Minimum 1]]
-    - [[Bare Minimum 2]]
+    - [[Bare Minimum]]
     - [[Advenced]]
     - [[Nightmare]]
 - 룰
