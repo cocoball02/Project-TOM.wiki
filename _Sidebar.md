@@ -21,7 +21,7 @@
     - [[회고 템플릿]]
     - [[SoftWare Requirement]]
     - [[Bare Minimum]]
-    - [[Advenced]]
+    - [[Advanced]]
     - [[Nightmare]]
 - 룰
   - [[팀&커밋 룰]]
