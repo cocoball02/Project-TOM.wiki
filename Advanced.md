@@ -41,7 +41,7 @@
 ### 5F
 |5F Review|내용|
 |-------------------|---------------------|
-|Fact||
+|Fact|JWT Token과 Passport 모듈을 사용한 Google Oauth 기능을 만들었다.|
 |Feeling||
 |Finding||
 |Future Action||
