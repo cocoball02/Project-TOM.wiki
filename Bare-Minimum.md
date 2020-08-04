@@ -41,10 +41,10 @@
 ### 5F
 |5F Review|내용|
 |-------------------|---------------------|
-|Fact||
-|Feeling||
-|Finding||
-|Future Action||
+|Fact|Goods, Mypage Testcase와 User, Mypage, Goods 관련 API를 구현했다.|
+|Feeling|Testcase가 생각보다 쉽지 않았다. 특히 TC를 작성할때 어디까지 케이스를 작성해야할지 감이 안왔다. 또한 실제로 API를 구현하며 실제 서비스는 이전까지 하던것보다 예외처리도 많이해야해서 생각할 부분이 많다고 생각했다.|
+|Finding|TC는 손이 많이간다..|
+|Future Action|Mocha Test를 조금 더 공부할 생각이며 실제 서비스되는 경우 예외처리를 어떤 방식으로 하는지 학습할 생각이다.|
 |Feedback||
 </details>
 
